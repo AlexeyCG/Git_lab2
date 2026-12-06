@@ -1,3 +1,15 @@
-target/ 
-.idea/ 
-*.iml 
+# Артефакты сборки Maven
+target/
+dependency-reduced-pom.xml
+
+# Файлы IDE и редакторов
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# Временные файлы ОС
+Thumbs.db
+desktop.ini
